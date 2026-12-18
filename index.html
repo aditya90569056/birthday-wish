@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday!</title>
+<meta name="claude:search" content="A light pink birthday page for a best friend. A big cursive Happy Birthday title where a butterfly lands and flies away in a loop, a spinning vinyl record with cycling photos, a handwritten card with cute doodles, and a flower that blooms as you scroll down.">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Caveat:wght@500;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+ <section class="hero">
+  <h1><span>Happy</span><span>Birthday</span></h1>
+  <p class="nm" id="nm">Aishwarya</p>
+  <div class="portrait-wrap">
+   <span class="portrait-deco deco-flower flower-one" aria-hidden="true">&#127800;</span>
+   <span class="portrait-deco deco-flower flower-two" aria-hidden="true">&#127799;</span>
+   <span class="portrait-deco deco-flower flower-three" aria-hidden="true">&#127804;</span>
+   <span class="portrait-deco deco-butterfly butterfly-one" aria-hidden="true">&#129419;</span>
+   <span class="portrait-deco deco-butterfly butterfly-two" aria-hidden="true">&#129419;</span>
+   <img class="girl-photo" src="girl.jpg" alt="Birthday girl">
+  </div>
+  <div class="bf"><svg viewBox="0 0 64 60"><g class="wl"><path d="M32 30C20 4 2 6 4 22c1 10 12 14 28 8z" fill="#ff8fbf"/><path d="M32 32C18 36 8 46 16 54c8 6 14-10 16-22z" fill="#ffc2dc"/><circle cx="16" cy="20" r="4" fill="#fff"/></g><g class="wr"><path d="M32 30C44 4 62 6 60 22c-1 10-12 14-28 8z" fill="#ff8fbf"/><path d="M32 32c14 4 24 14 16 22-8 6-14-10-16-22z" fill="#ffc2dc"/><circle cx="48" cy="20" r="4" fill="#fff"/></g><rect x="30" y="20" width="4" height="28" rx="2" fill="#7a3552"/><path d="M31 20q-6-12-10-12M33 20q6-12 10-12" stroke="#7a3552" fill="none" stroke-width="1.5"/></svg></div>
+ </section>
+
+ <div class="sec">Now playing 🎵</div>
+ <div class="player">
+  <div class="disc"><div class="lab" id="lab"></div><div class="hole"></div></div>
+  <div class="arm"></div>
+  <span class="note" style="left:2%;top:30%">🎵</span><span class="note" style="left:90%;top:60%;animation-delay:1.3s">💗</span><span class="note" style="left:14%;top:80%;animation-delay:2.4s">🎶</span>
+ </div>
+ <p class="nowp">♪ our song, just for you ♪</p>
+ <audio id="birthdayAudio" src="Ruth%20B.%20-%20Dandelions%20(Lyrics).mp3" preload="auto" loop></audio>
+ <div class="music-controls" aria-label="Music controls">
+  <button id="musicPlay" type="button" aria-label="Play music">&#9654; Play</button>
+  <button id="musicPause" type="button" aria-label="Pause music" disabled>&#10074;&#10074; Pause</button>
+ </div>
+ <p class="music-status" id="musicStatus" aria-live="polite">Press play for a little birthday soundtrack</p>
+ <div class="strip"><div class="trk" id="trk"></div></div>
+
+ <section class="memories" aria-label="Birthday memories">
+  <p class="memory-title">A few little moments <span>♡</span></p>
+  <div class="memory-cloud" id="memoryCloud"></div>
+ </section>
+
+ <div class="magic-action"><button id="magicBtn" type="button">Tap to see the magic ✨</button><p>A little birthday surprise, just for you</p></div>
+
+ <section class="card">
+  <div class="tape"></div>
+  <span class="st" style="left:-8px;top:-8px">🌸</span><span class="st" style="right:-6px;top:-10px">✨</span><span class="st" style="right:-8px;bottom:36px">🎀</span><span class="st" style="left:-10px;bottom:-12px">💖</span>
+  <p>Dear <span id="nm2">Aishwarya</span>,</p>
+  <p>Happy Birthday! 🎂 I wanted to wish you face to face with a giant smile, but work keeps us both so busy.</p>
+  <p>Thank you for always remembering me and making my days softer and happier. 🌷</p>
+  <p>I promise we will meet soon and celebrate properly, with cake and lots of giggles. </p>
+  <p class="sg">Thanks a  lots </p>
+ </section>
+
+ <div class="go"><button id="sd">Scroll down ↓ 🌸</button></div>
+</div>
+
+<section id="bloom">
+ <div class="stick" id="stick">
+  <svg viewBox="0 0 300 500" aria-hidden="true">
+   <path id="stem" d="M150 490C138 410 164 330 150 215" stroke="#5fae6b" stroke-width="9" stroke-linecap="round" fill="none"/>
+   <g id="lf1"><path d="M0 0C20-34 56-34 70-10C48 8 20 8 0 0z" fill="#79c783"/></g>
+   <g id="lf2"><path d="M0 0C-20-34-56-34-70-10C-48 8-20 8 0 0z" fill="#6bbd77"/></g>
+   <g id="head"></g>
+  </svg>
+  <div id="bt"><b>Bloom like this, always</b><span>Happy Birthday, <i id="nm3">Aishwarya</i> 💐</span></div>
+ </div>
+</section>
+
+<div class="video-modal" id="videoModal" hidden role="dialog" aria-modal="true" aria-label="Birthday video">
+ <div class="video-panel"><button class="video-close" id="videoClose" type="button" aria-label="Close video">×</button>
+  <p class="video-caption">Your little birthday surprise ✨</p>
+  <video id="birthdayVideo" controls playsinline preload="metadata">
+   <source src="video_2026-12-18_14-00-07.mp4" type="video/mp4">
+   Your browser does not support video playback.
+  </video>
+  <p class="video-help" id="videoHelp" hidden>The birthday video couldn’t be loaded. Please check that the video file is still in this folder.</p>
+ </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
